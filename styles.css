@@ -1,20 +1,22 @@
-:root {
-  --cream: #FFF3D8;
-  --paper: #FFFBF2;
-  --brown: #50321F;
-  --terracotta: #B84432;
-  --green: #46512F;
-  --saffron: #F4CF62;
-  --line: #E7CBA8;
-  --muted: #79614C;
 
-  --orange: #E88735;
-  --field: #D9A044;
-  --rose: #C85C43;
-  --light-yellow: #FFF0B7;
- --serif: "Yeseva One", Georgia, serif;
---sans: "DM Sans", Arial, sans-serif;
+:root {
+  --cream: #761D2B;
+  --paper: #F9EBDD;
+  --brown: #542C28;
+  --terracotta: #A83A3A;
+  --green: #761D2B;
+  --saffron: #F6C7A8;
+  --line: #D8B995;
+  --muted: #E5C5AE;
+  --orange: #C65A3A;
+  --field: #D8B995;
+  --rose: #F6C7A8;
+  --light-yellow: #F9EBDD;
+
+  --serif: "Playfair Display", Georgia, serif;
+  --sans: "DM Sans", Arial, sans-serif;
 }
+
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:24px}
 body{margin:0;background:var(--paper);color:var(--brown);font-family:var(--sans);-webkit-font-smoothing:antialiased}
@@ -477,4 +479,137 @@ textarea {
   font-size: 10px;
   letter-spacing: 2px;
   line-height: 1.4;
+}
+
+/* ==================================
+   THE MILLETO - CRIMSON RED THEME
+================================== */
+
+body {
+  background: #761D2B;
+  color: #F9EBDD;
+  font-family: var(--sans);
+}
+
+/* Header and navigation */
+.site-header {
+  background: #761D2B;
+  border-bottom: 1px solid #D8B995;
+}
+
+.site-header a,
+.site-header .wordmark,
+.site-header .wordmark-text > span {
+  color: #F9EBDD;
+}
+
+.site-header .wordmark-text small {
+  color: #F6C7A8;
+}
+
+/* Main headings */
+h1, h2, h3,
+.hero-copy h1,
+.section-heading,
+.story h2,
+.shop h2 {
+  font-family: "Playfair Display", Georgia, serif;
+  color: #F6C7A8;
+  font-weight: 700;
+}
+
+/* Hero section */
+.hero {
+  background: #761D2B;
+}
+
+.hero-copy p {
+  color: #F9EBDD;
+}
+
+/* Story and shop sections */
+.story,
+.shop {
+  background: #761D2B;
+  color: #F9EBDD;
+}
+
+.story p,
+.shop p {
+  color: #F9EBDD;
+}
+
+/* Product cards */
+.product-card {
+  background: #F9EBDD;
+  color: #542C28;
+  border: 1px solid #D8B995;
+}
+
+.product-card h3,
+.product-card p {
+  color: #542C28;
+}
+
+/* Buttons */
+button,
+.button,
+.checkout-button {
+  background: #F6C7A8;
+  color: #542C28;
+  border: 1px solid #F6C7A8;
+  font-weight: 700;
+}
+
+button:hover,
+.button:hover,
+.checkout-button:hover {
+  background: #D8B995;
+  color: #542C28;
+}
+
+/* Quote section */
+.quote-band {
+  background: #542C28;
+  color: #F6C7A8;
+}
+
+.quote-band p,
+.quote-band h2 {
+  color: #F6C7A8;
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+/* Checkout */
+.checkout,
+#checkout {
+  background: #761D2B;
+  color: #F9EBDD;
+}
+
+.checkout input,
+.checkout textarea,
+.checkout select {
+  background: #F9EBDD;
+  color: #542C28;
+  border: 1px solid #D8B995;
+}
+
+/* Footer */
+.site-footer {
+  background: #542C28;
+  color: #F9EBDD;
+  border-top: 1px solid #D8B995;
+}
+
+.site-footer a,
+.site-footer p {
+  color: #F6C7A8;
+}
+
+/* Borders and separators */
+hr,
+.divider,
+.product-card {
+  border-color: #D8B995;
 }
